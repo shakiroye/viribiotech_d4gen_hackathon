@@ -1,0 +1,35 @@
+{
+  "lstm_available": true,
+  "lstm_n_features": 17,
+  "lstm_hidden_size": 256,
+  "lstm_n_layers": 3,
+  "lstm_n_outputs": 2,
+  "seq_len": 120,
+  "lstm_features": [
+    "temperature",
+    "ph",
+    "orp",
+    "vfa_alkalinity_ratio",
+    "alkalinity",
+    "vfa",
+    "nh4",
+    "nh3_free_mg_l",
+    "inhibition_index",
+    "biogas_flow",
+    "ch4_pct",
+    "h2_ppm",
+    "methanogen_activity",
+    "ch4_production_rate",
+    "feed_flow_rate",
+    "hrt_days",
+    "olr"
+  ],
+  "metrics": {
+    "rmse_ch4_1h": 0.524167537689209,
+    "nrmse_ch4_1h_pct": 0.7879693685607463,
+    "r2_ch4_1h": 0.9995550000749063,
+    "rmse_ch4_24h": 0.7360931038856506,
+    "nrmse_ch4_24h_pct": 1.0235673821347269,
+    "r2_ch4_24h": 0.995846088975668
+  }
+}

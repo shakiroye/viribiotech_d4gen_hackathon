@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-06-05T21:53:37.716135+00:00",
+  "model_used": "us.anthropic.claude-sonnet-4-6",
+  "substrate_type": "lisier_porcin",
+  "sim_hour": 3.0,
+  "alert_level": 0,
+  "sanitary_alert": 0,
+  "text": "# RAPPORT BIOSÉCURITÉ — VIRIBIOTECH Thermophile\n**Substrat :** Lisier porcin | **t =** 3,0 h / 48 h | **Généré :** automatique\n\n---\n\n## [PROCESS] Résumé opérationnel\n\nLe bioréacteur opère en phase d'établissement (6,25 % du HRT nominal 48 h) avec une biologie remarquablement stable : température à **53,4 °C** (+1,4 °C au-dessus du seuil SPA 52 °C), pH à **7,53** (plage nominale 7,0–7,8) et rapport AGV/Alcalinité à **0,150** (seuil alarme 0,30), indiquant une absence de stress acidogène. L'activité méthanogène à **0,885** et le H₂ résiduel à **15 ppm** (précurseur critique > 100 ppm) confirment une communauté de méthanogènes hydrogenotrophes/acétoclastes non inhibée. La production de **92 L CH₄/h** est cohérente avec un OLR en montée progressive ; aucune alerte process active (0/3).\n\n---\n\n## [HYGIENISATION] Conformité pathogènes\n\n| Paramètre | Résultat | Cible réglementaire | Statut |\n|---|---|---|---|\n| Réduction *Salmonella* | **9,0 log** | ≥ 4 log | ✅ CONFORME |\n| Réduction *E. coli* | **9,0 log** | ≥ 3 log | ✅ CONFORME |\n| Survie helminthes | **0,050** | < 0,100 | ✅ CONFORME |\n| Charge virale résiduelle | **0,00 log** | < 1 log | ✅ CONFORME |\n| Risque SPA | **0,010** | < 0,05 (cible interne) | ✅ CONFORME |\n\nLa température thermophile maintenue (**≥ 52 °C**) assure les log-réductions exigées par le **Règlement CE 1069/2009, Art. 15 & Annexe V** pour les matières de catégorie 2/3. Le digestat est éligible au statut **\"matière transformée\"** selon la méthode normalisée.\n\n---\n\n## [FLEET] Analyse KPIs SRI/EYI/SCP/FRI\n\n- **SRI = 0,138** *(< 0,25 = zone verte)* — Risque de déstabilisation faible ; surveiller l'évolution en phase d'accumulation des AGV à mi-HRT (t ≈ 20–24 h).\n- **EYI = 0,090** *(cible opérationnelle > 0,40)* — Rendement énergétique bas, attendu à t = 3 h ; la montée en puissance CH₄ doit être confirmée entre t = 12–18 h.\n- **SCP = 0,981** *(> 0,95 = excellence sanitaire)* — Conformité pathogènes quasi-maximale, cohérente avec les 9,0 log observés.\n- **FRI = 0,375** *(zone intermédiaire, cible > 0,60)* — Robustesse substrat modérée, typique du lisier porcin en charge protéique élevée (NH₃ libre à **353 mg/L**, seuil inhibition ~400 mg/L). Marge tampon NH₃ résiduelle : **47 mg/L**.\n\n---\n\n## [REGULATORY] Statut réglementaire & digestat\n\nLe lisier porcin est classé **SPA Catégorie 2** (CE 1069/2009, Art. 9). Les conditions thermophiles validées (**≥ 52 °C, HRT 48 h**) permettent la valorisation du digestat comme **amendement organique** sous réserve de conformité Directive **91/676/CEE (Nitrates)** — épandage soumis aux plans de fumure et aux périodes d'interdiction. La traçabilité documentaire obligatoire inclut : log de température continu, analyses microbiologiques périodiques (*Salmonella*, *E. coli*, œufs d'helminthes), et registre CE 1069/2009. Risque réglementaire actuel : **FAIBLE**.\n\n---\n\n## [RECOMMANDATIONS] Actions One Health prioritaires\n\n**🔴 P1 — Surveillance NH₃ libre [immédiat, t < 6 h]**\nNH₃ libre à 353 mg/L, à **47 mg/L du seuil d'inhibition méthanogène (~400 mg/L)**. Implémenter une alerte automatique à 380 mg/L ; envisager dilution partielle (5–10 %) ou ajustement pH vers 7,2 pour réduire la fraction libre si tendance haussière confirmée.\n\n**🟡 P2 — Suivi EYI & OLR en phase de montée [t = 12–18 h]**\nEYI (0,090) reflète le démarrage ; valider le profil de production CH₄ à mi-HRT. Si EYI < 0,30 à t = 18 h, investiguer une sous-charge OLR ou une inhibition partielle des acétoclastes — envisager co-substrat carboné (glycérine brute, déchets végétaux) pour équilibrer le ratio C/N (actuellement bas, lisier porcin).\n\n**🟢 P3 — Consolidation FRI [avant prochain cycle, t < 48 h]**\nFRI = 0,375 signale une fragilité substrat. Planifier un audit de la composition du lisier entrant (MS, MV, ratio C/N, charge en Cu/Zn inhibiteurs potentiels) et établir un protocole de mélange stabilisant pour le cycle suivant, afin d'atteindre FRI > 0,60.\n\n---\n*Rapport généré par VIRIBIOTECH BioSec Engine v1.0 — Données simulées à valider par opérateur certifié.*",
+  "sections": {
+    "intro": "# RAPPORT BIOSÉCURITÉ — VIRIBIOTECH Thermophile\n**Substrat :** Lisier porcin | **t =** 3,0 h / 48 h | **Généré :** automatique\n\n---",
+    "process": "Le bioréacteur opère en phase d'établissement (6,25 % du HRT nominal 48 h) avec une biologie remarquablement stable : température à **53,4 °C** (+1,4 °C au-dessus du seuil SPA 52 °C), pH à **7,53** (plage nominale 7,0–7,8) et rapport AGV/Alcalinité à **0,150** (seuil alarme 0,30), indiquant une absence de stress acidogène. L'activité méthanogène à **0,885** et le H₂ résiduel à **15 ppm** (précurseur critique > 100 ppm) confirment une communauté de méthanogènes hydrogenotrophes/acétoclastes non inhibée. La production de **92 L CH₄/h** est cohérente avec un OLR en montée progressive ; aucune alerte process active (0/3).\n\n---",
+    "hygienisation": "| Paramètre | Résultat | Cible réglementaire | Statut |\n|---|---|---|---|\n| Réduction *Salmonella* | **9,0 log** | ≥ 4 log | ✅ CONFORME |\n| Réduction *E. coli* | **9,0 log** | ≥ 3 log | ✅ CONFORME |\n| Survie helminthes | **0,050** | < 0,100 | ✅ CONFORME |\n| Charge virale résiduelle | **0,00 log** | < 1 log | ✅ CONFORME |\n| Risque SPA | **0,010** | < 0,05 (cible interne) | ✅ CONFORME |\n\nLa température thermophile maintenue (**≥ 52 °C**) assure les log-réductions exigées par le **Règlement CE 1069/2009, Art. 15 & Annexe V** pour les matières de catégorie 2/3. Le digestat est éligible au statut **\"matière transformée\"** selon la méthode normalisée.\n\n---",
+    "fleet": "- **SRI = 0,138** *(< 0,25 = zone verte)* — Risque de déstabilisation faible ; surveiller l'évolution en phase d'accumulation des AGV à mi-HRT (t ≈ 20–24 h).\n- **EYI = 0,090** *(cible opérationnelle > 0,40)* — Rendement énergétique bas, attendu à t = 3 h ; la montée en puissance CH₄ doit être confirmée entre t = 12–18 h.\n- **SCP = 0,981** *(> 0,95 = excellence sanitaire)* — Conformité pathogènes quasi-maximale, cohérente avec les 9,0 log observés.\n- **FRI = 0,375** *(zone intermédiaire, cible > 0,60)* — Robustesse substrat modérée, typique du lisier porcin en charge protéique élevée (NH₃ libre à **353 mg/L**, seuil inhibition ~400 mg/L). Marge tampon NH₃ résiduelle : **47 mg/L**.\n\n---",
+    "regulatory": "Le lisier porcin est classé **SPA Catégorie 2** (CE 1069/2009, Art. 9). Les conditions thermophiles validées (**≥ 52 °C, HRT 48 h**) permettent la valorisation du digestat comme **amendement organique** sous réserve de conformité Directive **91/676/CEE (Nitrates)** — épandage soumis aux plans de fumure et aux périodes d'interdiction. La traçabilité documentaire obligatoire inclut : log de température continu, analyses microbiologiques périodiques (*Salmonella*, *E. coli*, œufs d'helminthes), et registre CE 1069/2009. Risque réglementaire actuel : **FAIBLE**.\n\n---",
+    "recommandations": "**🔴 P1 — Surveillance NH₃ libre [immédiat, t < 6 h]**\nNH₃ libre à 353 mg/L, à **47 mg/L du seuil d'inhibition méthanogène (~400 mg/L)**. Implémenter une alerte automatique à 380 mg/L ; envisager dilution partielle (5–10 %) ou ajustement pH vers 7,2 pour réduire la fraction libre si tendance haussière confirmée.\n\n**🟡 P2 — Suivi EYI & OLR en phase de montée [t = 12–18 h]**\nEYI (0,090) reflète le démarrage ; valider le profil de production CH₄ à mi-HRT. Si EYI < 0,30 à t = 18 h, investiguer une sous-charge OLR ou une inhibition partielle des acétoclastes — envisager co-substrat carboné (glycérine brute, déchets végétaux) pour équilibrer le ratio C/N (actuellement bas, lisier porcin).\n\n**🟢 P3 — Consolidation FRI [avant prochain cycle, t < 48 h]**\nFRI = 0,375 signale une fragilité substrat. Planifier un audit de la composition du lisier entrant (MS, MV, ratio C/N, charge en Cu/Zn inhibiteurs potentiels) et établir un protocole de mélange stabilisant pour le cycle suivant, afin d'atteindre FRI > 0,60.\n\n---\n*Rapport généré par VIRIBIOTECH BioSec Engine v1.0 — Données simulées à valider par opérateur certifié.*"
+  },
+  "metrics_used": {
+    "substrate_type": "lisier_porcin",
+    "sim_hour": 3,
+    "process": {
+      "temperature": 53.35057566442646,
+      "ph": 7.530669348067316,
+      "vfa_alkalinity_ratio": 0.1495293959302008,
+      "h2_ppm": 15.401308427603116,
+      "ch4_production_rate": 91.62466129945176,
+      "nh3_free_mg_l": 352.55257122225186,
+      "methanogen_activity": 0.8849732940144689,
+      "inhibition_index": 0.0,
+      "alert_level": 0,
+      "sanitary_alert_level": 0
+    },
+    "hygienization": {
+      "salmonella_log_reduction": 9.0,
+      "ecoli_log_reduction": 9.0,
+      "helminth_survival_risk": 0.05,
+      "residual_viral_load": 0.0,
+      "spa_nonconformity_risk": 0.0104999999999999
+    },
+    "fleet": {
+      "SRI": 0.1381428312429109,
+      "EYI": 0.0897547702525241,
+      "SCP": 0.9808,
+      "FRI": 0.3754706040697992
+    },
+    "economics": {
+      "margin_eur_h": 0.0408679423977731,
+      "revenue_eur_h": 0.054974796779671
+    },
+    "recent_alerts": []
+  },
+  "bedrock_ok": true
+}

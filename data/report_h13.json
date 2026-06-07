@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-06-05T21:54:59.576976+00:00",
+  "model_used": "us.anthropic.claude-sonnet-4-6",
+  "substrate_type": "lisier_porcin",
+  "sim_hour": 13.0,
+  "alert_level": 2,
+  "sanitary_alert": 0,
+  "text": "# RAPPORT BIOSÉCURITÉ VIRIBIOTECH\n**Substrat :** Lisier porcin | **Horodatage :** 13.0h / 48h | **Régime :** Thermophile\n\n---\n\n## [PROCESS] Résumé opérationnel\n\nLe bioréacteur opère à **52.8 °C** (seuil SPA ≥ 52 °C respecté de +0.8 °C), mais présente un déséquilibre biologique sévère : le ratio **AGV/Alcalinité atteint 0.966** (seuil alarme 0.30), signalant une accumulation critique d'acides gras volatils et une acidification franche confirmée par un **pH de 6.46** (nominal 7.0–7.8). La concentration en **H₂ à 189 ppm** (>100 ppm) traduit une inhibition de la syntrophie et une dépression de l'activité méthanogène (indice 0.596). La production de CH₄ est effondrée à **29 L/h**, avec un index d'inhibition global de **0.450** — 2 alertes process actives sur 3.\n\n---\n\n## [HYGIENISATION] Conformité pathogènes\n\n| Paramètre | Résultat | Cible CE 1069/2009 | Statut |\n|---|---|---|---:|\n| Réduction *Salmonella* | **9.0 log** | ≥ 4 log | ✅ Conforme |\n| Réduction *E. coli* | **9.0 log** | ≥ 3 log | ✅ Conforme |\n| Survie helminthes | **0.050** | < 0.1 | ✅ Conforme |\n| Charge virale résiduelle | **0.00 log** | < 1 log | ✅ Conforme |\n| Risque SPA résiduel | **0.010** | — | ✅ Maîtrisé |\n\nL'hygiénisation thermophile est **pleinement conforme** au règlement **(CE) n° 1069/2009** — la température maintenue ≥ 52 °C garantit les abattements requis pour les sous-produits animaux de catégorie 2 (lisier porcin).\n\n---\n\n## [FLEET] Analyse KPIs SRI/EYI/SCP/FRI\n\n- **SRI = 0.719** ⚠️ Critique (seuil d'alerte typique > 0.60) : instabilité biologique majeure, risque d'effondrement de la communauté méthanogène à court terme.\n- **EYI = 0.029** 🔴 Quasi-nul (valeur nominale attendue > 0.40) : la valorisation énergétique est inexistante — marge économique résiduelle de **0.0042 EUR/h** non viable.\n- **SCP = 0.981** ✅ Excellent : la performance sanitaire compense partiellement le déficit process.\n- **FRI = 0.125** 🔴 Très fragile : le réacteur n'absorbe aucun choc de charge ou de composition — vulnérabilité maximale à toute variation d'OLR ou de HRT.\n\n---\n\n## [REGULATORY] Statut réglementaire & digestat\n\nLe lisier porcin relève de la **Catégorie 2 (CE 1069/2009, Art. 9)**. Le traitement thermophile continu ≥ 52 °C classe le digestat en **matière transformée de Catégorie 2**, épandable sous dérogation nationale avec traçabilité complète. La **Directive 91/676/CEE (Nitrates)** impose une gestion des apports azotés : avec **NH₃ libre à 33 mg/L** (sous le seuil inhibiteur de ~400 mg/L), le digestat reste azotant — l'enregistrement des volumes et des parcelles d'épandage est **obligatoire**. Aucune alerte sanitaire active (0/2) : le statut réglementaire du digestat est **conditionnel — maintenu sous surveillance thermique stricte**.\n\n---\n\n## [RECOMMANDATIONS] Actions One Health prioritaires\n\n**🔴 ACTION 1 — Correction pH/AGV [IMMÉDIAT < 2h]**\nInjection de **NaHCO₃ ou Ca(OH)₂** pour remonter le pH vers 7.0–7.2 et réduire le ratio AGV/Alcalinité sous 0.30. Réduire simultanément l'**OLR de 30 à 50 %** pour soulager les méthanogènes. Risque d'effondrement biologique irréversible si non traité.\n\n**🟠 ACTION 2 — Surveillance renforcée H₂ et méthanogènes [< 6h]**\nAugmenter la fréquence de mesure H₂ (toutes les 30 min). Un H₂ > 300 ppm déclencherait l'arrêt d'alimentation. Envisager un **co-substrat tampon** (déchets agro à fort pouvoir alcalinisant) pour renforcer le FRI (cible > 0.40).\n\n**🟡 ACTION 3 — Traçabilité réglementaire & audit digestat [< 24h]**\nDocumenter chaque lot de digestat produit pendant la phase instable (log température, pH, abattements pathogènes) pour garantir la conformité CE 1069/2009 en cas de contrôle. Notifier l'autorité compétente si le pH descend sous **6.20** (seuil d'invalidation de l'hygiénisation).\n\n---\n*Rapport généré automatiquement — VIRIBIOTECH Biosecurity Intelligence Platform*",
+  "sections": {
+    "intro": "# RAPPORT BIOSÉCURITÉ VIRIBIOTECH\n**Substrat :** Lisier porcin | **Horodatage :** 13.0h / 48h | **Régime :** Thermophile\n\n---",
+    "process": "Le bioréacteur opère à **52.8 °C** (seuil SPA ≥ 52 °C respecté de +0.8 °C), mais présente un déséquilibre biologique sévère : le ratio **AGV/Alcalinité atteint 0.966** (seuil alarme 0.30), signalant une accumulation critique d'acides gras volatils et une acidification franche confirmée par un **pH de 6.46** (nominal 7.0–7.8). La concentration en **H₂ à 189 ppm** (>100 ppm) traduit une inhibition de la syntrophie et une dépression de l'activité méthanogène (indice 0.596). La production de CH₄ est effondrée à **29 L/h**, avec un index d'inhibition global de **0.450** — 2 alertes process actives sur 3.\n\n---",
+    "hygienisation": "| Paramètre | Résultat | Cible CE 1069/2009 | Statut |\n|---|---|---|---:|\n| Réduction *Salmonella* | **9.0 log** | ≥ 4 log | ✅ Conforme |\n| Réduction *E. coli* | **9.0 log** | ≥ 3 log | ✅ Conforme |\n| Survie helminthes | **0.050** | < 0.1 | ✅ Conforme |\n| Charge virale résiduelle | **0.00 log** | < 1 log | ✅ Conforme |\n| Risque SPA résiduel | **0.010** | — | ✅ Maîtrisé |\n\nL'hygiénisation thermophile est **pleinement conforme** au règlement **(CE) n° 1069/2009** — la température maintenue ≥ 52 °C garantit les abattements requis pour les sous-produits animaux de catégorie 2 (lisier porcin).\n\n---",
+    "fleet": "- **SRI = 0.719** ⚠️ Critique (seuil d'alerte typique > 0.60) : instabilité biologique majeure, risque d'effondrement de la communauté méthanogène à court terme.\n- **EYI = 0.029** 🔴 Quasi-nul (valeur nominale attendue > 0.40) : la valorisation énergétique est inexistante — marge économique résiduelle de **0.0042 EUR/h** non viable.\n- **SCP = 0.981** ✅ Excellent : la performance sanitaire compense partiellement le déficit process.\n- **FRI = 0.125** 🔴 Très fragile : le réacteur n'absorbe aucun choc de charge ou de composition — vulnérabilité maximale à toute variation d'OLR ou de HRT.\n\n---",
+    "regulatory": "Le lisier porcin relève de la **Catégorie 2 (CE 1069/2009, Art. 9)**. Le traitement thermophile continu ≥ 52 °C classe le digestat en **matière transformée de Catégorie 2**, épandable sous dérogation nationale avec traçabilité complète. La **Directive 91/676/CEE (Nitrates)** impose une gestion des apports azotés : avec **NH₃ libre à 33 mg/L** (sous le seuil inhibiteur de ~400 mg/L), le digestat reste azotant — l'enregistrement des volumes et des parcelles d'épandage est **obligatoire**. Aucune alerte sanitaire active (0/2) : le statut réglementaire du digestat est **conditionnel — maintenu sous surveillance thermique stricte**.\n\n---",
+    "recommandations": "**🔴 ACTION 1 — Correction pH/AGV [IMMÉDIAT < 2h]**\nInjection de **NaHCO₃ ou Ca(OH)₂** pour remonter le pH vers 7.0–7.2 et réduire le ratio AGV/Alcalinité sous 0.30. Réduire simultanément l'**OLR de 30 à 50 %** pour soulager les méthanogènes. Risque d'effondrement biologique irréversible si non traité.\n\n**🟠 ACTION 2 — Surveillance renforcée H₂ et méthanogènes [< 6h]**\nAugmenter la fréquence de mesure H₂ (toutes les 30 min). Un H₂ > 300 ppm déclencherait l'arrêt d'alimentation. Envisager un **co-substrat tampon** (déchets agro à fort pouvoir alcalinisant) pour renforcer le FRI (cible > 0.40).\n\n**🟡 ACTION 3 — Traçabilité réglementaire & audit digestat [< 24h]**\nDocumenter chaque lot de digestat produit pendant la phase instable (log température, pH, abattements pathogènes) pour garantir la conformité CE 1069/2009 en cas de contrôle. Notifier l'autorité compétente si le pH descend sous **6.20** (seuil d'invalidation de l'hygiénisation).\n\n---\n*Rapport généré automatiquement — VIRIBIOTECH Biosecurity Intelligence Platform*"
+  },
+  "metrics_used": {
+    "substrate_type": "lisier_porcin",
+    "sim_hour": 13,
+    "process": {
+      "temperature": 52.84537346414197,
+      "ph": 6.457490489818269,
+      "vfa_alkalinity_ratio": 0.9656625918631756,
+      "h2_ppm": 189.0366861414346,
+      "ch4_production_rate": 29.245141622761093,
+      "nh3_free_mg_l": 32.800571596368094,
+      "methanogen_activity": 0.5955054990393682,
+      "inhibition_index": 0.45,
+      "alert_level": 2,
+      "sanitary_alert_level": 0
+    },
+    "hygienization": {
+      "salmonella_log_reduction": 9.0,
+      "ecoli_log_reduction": 9.0,
+      "helminth_survival_risk": 0.05,
+      "residual_viral_load": 0.0,
+      "spa_nonconformity_risk": 0.0104999999999999
+    },
+    "fleet": {
+      "SRI": 0.7193529444282816,
+      "EYI": 0.0286483019978067,
+      "SCP": 0.9808,
+      "FRI": 0.125
+    },
+    "economics": {
+      "margin_eur_h": 0.0041991136359472,
+      "revenue_eur_h": 0.0175470849736566
+    },
+    "recent_alerts": []
+  },
+  "bedrock_ok": true
+}
